@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myportfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+
+<body>
+
+    <nav>
+        <div class="navbar">
+            <div class="imagelogo">
+                <img src="images/programmer.jpg" alt="">
+
+                <span class="pro_tech">My portfolio</span>
+
+            </div>
+            <ul class="menu" id="menu">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menubar" id="btnToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <div class="hero-image" id="Home">
+        <div class="hero-text">
+            <h1>I am Elvis Gatama</h1>
+            <p>And I'm a Software Engineer</p>
+            <a href="#btn"> <button>Hire me</button></a>
+
+        </div>
+
+    </div>
+
+    <div class="About" id="About">
+
+        <p>A driven and results-oriented Software Engineer with 4 years of experience in developing scalable web
+            applications and backend systems. Proficient in modern programming languages like Python and
+            JavaScript, and frameworks such as React and Spring Boot, I excel at translating complex business
+            requirements into elegant, efficient code. With a strong foundation in Agile methodologies and a
+            passion for continuous learning, I am adept at collaborating with cross-functional teams to deliver
+            high-quality software products and solve challenging technical problems. </p>
+        <ol id="">
+            <li>Programming Languages</li>
+            <li>Frameworks</li>
+            <li>Databases</li>
+            <li>Methodologies</li>
+        </ol>
+
+    </div>
+    <div class="main" id="Projects">
+        <div class="card">
+            <img src="images/elon.jpg" alt="John" style="width:auto">
+            <h1>John Doe</h1>
+            <p class="title">CEO & Founder, Example</p>
+            <p>Harvard University</p>
+            <div class="socialPages">
+                <a href="#"><i class="fa fa-dribbble"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa-linkedin"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+            </div>
+            <p><button>Contact</button></p>
+        </div>
+        <div class="card">
+            <img src="images/captain morgan.jpg" alt="mwash" style="width: auto;">
+            <h1>elvis Gatama</h1>
+            <p class="title"> developer</p>
+            <p>WIRE TECH</p>
+            <div class="socialPages">
+                <a href="#"><i class="fa fa-dribbble"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-linkedin"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+            </div>
+            <p><button>contact</button></p>
+        </div>
+        <div class="card">
+            <img src="images/programmer.jpg" alt="mwash" style="width: auto;">
+            <h1>elvis Gatama</h1>
+            <p class="title">Hacker</p>
+            <p>WORLD WIDE</p>
+            <div class="socialPages">
+                <a href="#"><i class="fa fa-dribbble"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-linkedin"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+            </div>
+            <p><button>contact</button></p>
+        </div>
+    </div>
+
+    <section class="contact" id="contact">
+        <div class="contactUs">
+            <h2>Contact Us</h2>
+            <form class="myForm" id="contactform">
+                <div class="inputsDetails" id="input">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">name</label>
+                        <input type="name" class="form-control" id="name" placeholder="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">phone</label>
+                        <input type="phone" class="form-control" id="phone" placeholder="phone" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">message</label>
+                        <input type="text" class="form-control" id="message" placeholder="message" required>
+                    </div>
+                    <button class="btn" id="btnSignup" onclick="contactForm()">submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="mainSavedData">
+        <div class="retriveData">
+            <h1>Saved Data</h1>
+            <p id="output"></p>
+        </div>
+        <button onclick="deleteData()">Delete data</button>
+    </section>
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="footer_sections">
+                <div class="no">
+                    <h1>Pro Tech</h1>
+                <p class="desc">
+                    We craft innovative software solutions tailored to our clients' needs. Our expert team delivers
+                    high-quality projects in a dynamic digital landscape.
+                </p>
+                </div>
+            </div>
+            <div class="footer_sections">
+                <h1>Quick Links</h1>
+                <a href="#">Privacy</a>
+                <a href="#">About</a>
+                <a href="#">Project</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer_sections">
+                <h1>Contact Us</h1>
+                <a href="#">protech@gmail.com</a>
+                <a href="#">+254722000000</a>
+                <div class="social">
+                    <a href="#"> <i class="fa fa-facebook"></i></a>
+                    <a href="#"> <i class="fa fa-google"></i></a>
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <p>2025@copy right Pro Tech</p>
+    </footer>
+
+    <script>
+        const btnToggle = document.getElementById("btnToggle");
+        const menu = document.getElementById("menu");
+
+        btnToggle.addEventListener('click', () => {
+            menu.classList.toggle('show'); //  toggle menu visibility
+        });
+    </script>
+    <!-- <script src="script.js"></script> -->
+</body>
+
+</html>
