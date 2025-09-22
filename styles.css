@@ -30,7 +30,7 @@ html {
 }
 
 .menu {
-    menu-style: none;
+    list-style: none;
     display: flex;
     gap: 20px;
     align-items: center;
@@ -357,7 +357,7 @@ textarea {
 
     .main {
         display: block;
-        grid-template-columns: repeat(2,!important 1fr);
+        grid-template-columns: repeat(2,1fr);
         gap: 10px;
     }
 
@@ -383,9 +383,10 @@ textarea {
     .desc {
     max-width: 350px;
     text-align: center;
+    }
 }
 
-}
+
 
 /* Small mobile(480px and below) */
 @media(max-width: 480px) {
